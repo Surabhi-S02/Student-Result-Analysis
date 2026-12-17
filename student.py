@@ -47,11 +47,15 @@ if uploaded_file is None:
 df=pd.read_csv(uploaded_file)
 
 # Subject columns in your dataset
-subject_columns=[
-     "Math_Marks",
-     "Science_Marks",
-     "English_Marks",
+subject_columns = [
+    col for col in df.columns
+    if col.endswith("_Marks")
+    and col != "Total_Marks"
 ]
+
+number_of_subjects = len(subject_columns)
+
+st.metric("Number of Subjects", number_of_subjects)
 
 # RAW DATA
 if selected=="Raw Data":
