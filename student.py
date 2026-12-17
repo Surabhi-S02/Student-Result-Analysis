@@ -177,7 +177,7 @@ elif selected=="Pivot Table":
           id_vars=["Student_Name"],
           value_vars=subject_columns,
           var_name="Subject",
-          value_name="Total_Marks"
+          value_name="Marks"
      )
 
      pivot=melted_df.pivot_table(
