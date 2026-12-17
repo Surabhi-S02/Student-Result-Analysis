@@ -181,7 +181,7 @@ elif selected=="Pivot Table":
      )
 
      pivot=melted_df.pivot_table(
-          values="Total_Marks",
+          values="Marks",
           index="Student_Name",
           columns="Subject",
           aggfunc="sum"
